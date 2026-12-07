@@ -1,0 +1,534 @@
+[
+  {
+    "id": 1,
+    "listing_code": "LND-2026-001",
+    "title": "Prime Residential Plot near SG Highway",
+    "land_type": "Residential",
+    "zoning": "R1 - Low Density Residential",
+    "status": "Available",
+    "price_inr": 18500000,
+    "price_per_sq_ft": 3700,
+    "negotiable": true,
+    "area": {
+      "value": 5000,
+      "unit": "sq_ft",
+      "dimensions_ft": "50x100"
+    },
+    "location": {
+      "address": "Plot 42, Bodakdev Extension",
+      "locality": "Bodakdev",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "380054",
+      "coordinates": {
+        "latitude": 23.0387,
+        "longitude": 72.5118
+      }
+    },
+    "legal": {
+      "ownership_type": "Freehold",
+      "title_clear": true,
+      "na_approved": true,
+      "encumbrance_free": true,
+      "survey_number": "142/B"
+    },
+    "features": {
+      "facing": "East",
+      "corner_plot": true,
+      "road_width_ft": 40,
+      "boundary_wall": true,
+      "soil_type": "Alluvial"
+    },
+    "utilities": {
+      "water_supply": true,
+      "electricity": true,
+      "drainage": true,
+      "fiber_internet": true
+    },
+    "nearby_landmarks": [
+      {
+        "name": "SG Highway",
+        "distance_km": 1.2
+      },
+      {
+        "name": "Thaltej Metro Station",
+        "distance_km": 2.1
+      }
+    ],
+    "seller": {
+      "id": 101,
+      "name": "Rajesh Patel",
+      "type": "Owner",
+      "phone": "+91-9825011223",
+      "email": "rajesh.patel@example.com",
+      "verified": true
+    },
+    "listed_at": "2026-10-15T09:30:00Z",
+    "updated_at": "2026-11-28T14:15:00Z"
+  },
+  {
+    "id": 2,
+    "listing_code": "LND-2026-002",
+    "title": "Commercial Corner Land on Ring Road",
+    "land_type": "Commercial",
+    "zoning": "C2 - General Commercial",
+    "status": "Available",
+    "price_inr": 45000000,
+    "price_per_sq_ft": 4500,
+    "negotiable": true,
+    "area": {
+      "value": 10000,
+      "unit": "sq_ft",
+      "dimensions_ft": "100x100"
+    },
+    "location": {
+      "address": "Survey 88, SP Ring Road",
+      "locality": "Bopal",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "380058",
+      "coordinates": {
+        "latitude": 23.0258,
+        "longitude": 72.4673
+      }
+    },
+    "legal": {
+      "ownership_type": "Freehold",
+      "title_clear": true,
+      "na_approved": true,
+      "encumbrance_free": true,
+      "survey_number": "88/1"
+    },
+    "features": {
+      "facing": "North-East",
+      "corner_plot": true,
+      "road_width_ft": 80,
+      "boundary_wall": false,
+      "soil_type": "Sandy Loam"
+    },
+    "utilities": {
+      "water_supply": true,
+      "electricity": true,
+      "drainage": true,
+      "fiber_internet": true
+    },
+    "nearby_landmarks": [
+      {
+        "name": "Bopal Cross Roads",
+        "distance_km": 0.8
+      },
+      {
+        "name": "Zydus Hospital",
+        "distance_km": 4.5
+      }
+    ],
+    "seller": {
+      "id": 102,
+      "name": "Apex Realty Group",
+      "type": "Broker",
+      "phone": "+91-9825044556",
+      "email": "sales@apexrealty.example.com",
+      "verified": true
+    },
+    "listed_at": "2026-10-20T11:00:00Z",
+    "updated_at": "2026-11-30T10:00:00Z"
+  },
+  {
+    "id": 3,
+    "listing_code": "LND-2026-003",
+    "title": "Fertile Agricultural Farm Land with Borewell",
+    "land_type": "Agricultural",
+    "zoning": "A1 - Agricultural Zone",
+    "status": "Available",
+    "price_inr": 12000000,
+    "price_per_sq_ft": 275,
+    "negotiable": false,
+    "area": {
+      "value": 43560,
+      "unit": "sq_ft",
+      "dimensions_ft": "200x217.8"
+    },
+    "location": {
+      "address": "Village Telav, Sanand Road",
+      "locality": "Sanand",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "382110",
+      "coordinates": {
+        "latitude": 22.9912,
+        "longitude": 72.3814
+      }
+    },
+    "legal": {
+      "ownership_type": "Freehold",
+      "title_clear": true,
+      "na_approved": false,
+      "encumbrance_free": true,
+      "survey_number": "312/A"
+    },
+    "features": {
+      "facing": "South",
+      "corner_plot": false,
+      "road_width_ft": 20,
+      "boundary_wall": false,
+      "soil_type": "Black Cotton"
+    },
+    "utilities": {
+      "water_supply": true,
+      "electricity": true,
+      "drainage": false,
+      "fiber_internet": false
+    },
+    "nearby_landmarks": [
+      {
+        "name": "Sanand GIDC",
+        "distance_km": 5.0
+      },
+      {
+        "name": "Nalsarovar Highway",
+        "distance_km": 1.5
+      }
+    ],
+    "seller": {
+      "id": 103,
+      "name": "Maheshbhai Desai",
+      "type": "Owner",
+      "phone": "+91-9879012345",
+      "email": "mahesh.desai@example.com",
+      "verified": true
+    },
+    "listed_at": "2026-11-01T08:15:00Z",
+    "updated_at": "2026-11-25T16:45:00Z"
+  },
+  {
+    "id": 4,
+    "listing_code": "LND-2026-004",
+    "title": "Industrial Warehouse Plot in Changodar GIDC",
+    "land_type": "Industrial",
+    "zoning": "I2 - Medium Industrial",
+    "status": "Under Offer",
+    "price_inr": 32000000,
+    "price_per_sq_ft": 1600,
+    "negotiable": true,
+    "area": {
+      "value": 20000,
+      "unit": "sq_ft",
+      "dimensions_ft": "100x200"
+    },
+    "location": {
+      "address": "Plot 19, Phase 2, Changodar",
+      "locality": "Changodar",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "382213",
+      "coordinates": {
+        "latitude": 22.9234,
+        "longitude": 72.4356
+      }
+    },
+    "legal": {
+      "ownership_type": "Leasehold",
+      "title_clear": true,
+      "na_approved": true,
+      "encumbrance_free": true,
+      "survey_number": "GIDC-P2-19"
+    },
+    "features": {
+      "facing": "West",
+      "corner_plot": false,
+      "road_width_ft": 60,
+      "boundary_wall": true,
+      "soil_type": "Laterite"
+    },
+    "utilities": {
+      "water_supply": true,
+      "electricity": true,
+      "drainage": true,
+      "fiber_internet": true
+    },
+    "nearby_landmarks": [
+      {
+        "name": "NH-47 Sarkhej-Bavla Highway",
+        "distance_km": 0.6
+      },
+      {
+        "name": "Sarkhej Junction",
+        "distance_km": 9.5
+      }
+    ],
+    "seller": {
+      "id": 104,
+      "name": "Gujarat Industrial Estates",
+      "type": "Developer",
+      "phone": "+91-9824098765",
+      "email": "info@gie.example.com",
+      "verified": true
+    },
+    "listed_at": "2026-09-10T12:00:00Z",
+    "updated_at": "2026-12-01T09:20:00Z"
+  },
+  {
+    "id": 5,
+    "listing_code": "LND-2026-005",
+    "title": "Gated Community Villa Plot in Shilaj",
+    "land_type": "Residential",
+    "zoning": "R1 - Low Density Residential",
+    "status": "Available",
+    "price_inr": 24000000,
+    "price_per_sq_ft": 4000,
+    "negotiable": false,
+    "area": {
+      "value": 6000,
+      "unit": "sq_ft",
+      "dimensions_ft": "60x100"
+    },
+    "location": {
+      "address": "Greenwoods Enclave, Plot 7",
+      "locality": "Shilaj",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "380059",
+      "coordinates": {
+        "latitude": 23.0561,
+        "longitude": 72.4789
+      }
+    },
+    "legal": {
+      "ownership_type": "Freehold",
+      "title_clear": true,
+      "na_approved": true,
+      "encumbrance_free": true,
+      "survey_number": "210/3"
+    },
+    "features": {
+      "facing": "North",
+      "corner_plot": false,
+      "road_width_ft": 30,
+      "boundary_wall": true,
+      "soil_type": "Alluvial"
+    },
+    "utilities": {
+      "water_supply": true,
+      "electricity": true,
+      "drainage": true,
+      "fiber_internet": true
+    },
+    "nearby_landmarks": [
+      {
+        "name": "Shilaj Circle",
+        "distance_km": 1.0
+      },
+      {
+        "name": "Sindhu Bhavan Road",
+        "distance_km": 3.2
+      }
+    ],
+    "seller": {
+      "id": 105,
+      "name": "Neha Shah",
+      "type": "Owner",
+      "phone": "+91-9909011122",
+      "email": "neha.shah@example.com",
+      "verified": false
+    },
+    "listed_at": "2026-11-12T15:30:00Z",
+    "updated_at": "2026-12-02T11:10:00Z"
+  },
+  {
+    "id": 6,
+    "listing_code": "LND-2026-006",
+    "title": "Weekend Farmhouse Plot near Nalsarovar",
+    "land_type": "Agricultural",
+    "zoning": "A1 - Agricultural Zone",
+    "status": "Sold",
+    "price_inr": 6500000,
+    "price_per_sq_ft": 325,
+    "negotiable": false,
+    "area": {
+      "value": 20000,
+      "unit": "sq_ft",
+      "dimensions_ft": "100x200"
+    },
+    "location": {
+      "address": "Nalsarovar Lake Road, Plot 12",
+      "locality": "Vekariya",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "382170",
+      "coordinates": {
+        "latitude": 22.8215,
+        "longitude": 72.0542
+      }
+    },
+    "legal": {
+      "ownership_type": "Freehold",
+      "title_clear": true,
+      "na_approved": false,
+      "encumbrance_free": true,
+      "survey_number": "45/C"
+    },
+    "features": {
+      "facing": "East",
+      "corner_plot": true,
+      "road_width_ft": 25,
+      "boundary_wall": true,
+      "soil_type": "Sandy Loam"
+    },
+    "utilities": {
+      "water_supply": true,
+      "electricity": true,
+      "drainage": false,
+      "fiber_internet": false
+    },
+    "nearby_landmarks": [
+      {
+        "name": "Nalsarovar Bird Sanctuary",
+        "distance_km": 3.5
+      }
+    ],
+    "seller": {
+      "id": 106,
+      "name": "Nature Homes Developers",
+      "type": "Developer",
+      "phone": "+91-9825077889",
+      "email": "contact@naturehomes.example.com",
+      "verified": true
+    },
+    "listed_at": "2026-08-05T10:00:00Z",
+    "updated_at": "2026-11-18T17:00:00Z"
+  },
+  {
+    "id": 7,
+    "listing_code": "LND-2026-007",
+    "title": "Mixed-Use Development Land in GIFT City Peripheral",
+    "land_type": "Mixed-Use",
+    "zoning": "MU1 - Mixed Commercial & Residential",
+    "status": "Available",
+    "price_inr": 85000000,
+    "price_per_sq_ft": 5667,
+    "negotiable": true,
+    "area": {
+      "value": 15000,
+      "unit": "sq_ft",
+      "dimensions_ft": "100x150"
+    },
+    "location": {
+      "address": "Randesan Road, Near GIFT Bridge",
+      "locality": "Randesan",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "pincode": "382007",
+      "coordinates": {
+        "latitude": 23.1645,
+        "longitude": 72.6621
+      }
+    },
+    "legal": {
+      "ownership_type": "Freehold",
+      "title_clear": true,
+      "na_approved": true,
+      "encumbrance_free": true,
+      "survey_number": "112/4"
+    },
+    "features": {
+      "facing": "North",
+      "corner_plot": true,
+      "road_width_ft": 60,
+      "boundary_wall": false,
+      "soil_type": "Alluvial"
+    },
+    "utilities": {
+      "water_supply": true,
+      "electricity": true,
+      "drainage": true,
+      "fiber_internet": true
+    },
+    "nearby_landmarks": [
+      {
+        "name": "GIFT City Main Gate",
+        "distance_km": 2.4
+      },
+      {
+        "name": "Infocity Metro Station",
+        "distance_km": 3.8
+      }
+    ],
+    "seller": {
+      "id": 102,
+      "name": "Apex Realty Group",
+      "type": "Broker",
+      "phone": "+91-9825044556",
+      "email": "sales@apexrealty.example.com",
+      "verified": true
+    },
+    "listed_at": "2026-11-18T14:20:00Z",
+    "updated_at": "2026-12-03T12:00:00Z"
+  },
+  {
+    "id": 8,
+    "listing_code": "LND-2026-008",
+    "title": "Budget Residential Plot in Nikol",
+    "land_type": "Residential",
+    "zoning": "R2 - Medium Density Residential",
+    "status": "Available",
+    "price_inr": 6200000,
+    "price_per_sq_ft": 2480,
+    "negotiable": true,
+    "area": {
+      "value": 2500,
+      "unit": "sq_ft",
+      "dimensions_ft": "25x100"
+    },
+    "location": {
+      "address": "Shreeji Park Society, Plot 34",
+      "locality": "Nikol",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": "382350",
+      "coordinates": {
+        "latitude": 23.0451,
+        "longitude": 72.6685
+      }
+    },
+    "legal": {
+      "ownership_type": "Freehold",
+      "title_clear": true,
+      "na_approved": true,
+      "encumbrance_free": false,
+      "survey_number": "76/B"
+    },
+    "features": {
+      "facing": "West",
+      "corner_plot": false,
+      "road_width_ft": 30,
+      "boundary_wall": true,
+      "soil_type": "Alluvial"
+    },
+    "utilities": {
+      "water_supply": true,
+      "electricity": true,
+      "drainage": true,
+      "fiber_internet": false
+    },
+    "nearby_landmarks": [
+      {
+        "name": "Nikol Gam",
+        "distance_km": 1.1
+      },
+      {
+        "name": "Odhav Ring Road",
+        "distance_km": 2.5
+      }
+    ],
+    "seller": {
+      "id": 107,
+      "name": "Kiran Prajapati",
+      "type": "Owner",
+      "phone": "+91-9725033445",
+      "email": "kiran.p@example.com",
+      "verified": true
+    },
+    "listed_at": "2026-11-25T09:00:00Z",
+    "updated_at": "2026-12-03T18:30:00Z"
+  }
+]
