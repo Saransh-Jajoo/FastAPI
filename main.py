@@ -49,4 +49,4 @@ def sort_records(sort_by: str = Query(..., description = "Order By Total Price o
     
     order_by = True if order == 'desc' else False
     sorted_records = sorted(records, key=valid_fields[sort_by], reverse=order_by)
-    return sorted_records
+    return sorted_records 
